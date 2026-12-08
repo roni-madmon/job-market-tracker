@@ -1,4 +1,4 @@
 ﻿company,board_token,collection_id,source,snapshot_saved_at_utc,raw_posting_count,israel_posting_count,matched_posting_count,empty_description_count,candidate_posting_count,analyzed_posting_count,posting_scope
-Similarweb,similarweb,158,greenhouse,2026-12-07T19:48:58.302135+00:00,49,16,7,0,0,7,all_seniority
-Forter,forter,159,greenhouse,2026-12-07T19:48:58.398788+00:00,22,8,1,0,0,1,all_seniority
-Gong,gongio,160,greenhouse,2026-12-07T19:48:58.498203+00:00,76,5,1,0,0,1,all_seniority
+Similarweb,similarweb,161,greenhouse,2026-12-08T18:40:39.646980+00:00,48,16,7,0,0,7,all_seniority
+Forter,forter,162,greenhouse,2026-12-08T18:40:39.811016+00:00,22,7,1,0,0,1,all_seniority
+Gong,gongio,163,greenhouse,2026-12-08T18:40:39.963717+00:00,77,6,2,0,0,2,all_seniority
